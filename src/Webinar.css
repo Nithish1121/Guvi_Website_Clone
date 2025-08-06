@@ -1,0 +1,46 @@
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+    padding: 20px;
+    height: 700px;
+    margin-top: 0;
+  }
+  
+  .card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    position: relative; /* Positioning context for badge or overlays */
+  }
+  
+  .card:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-img-top {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    position: relative; /* Positioning context for the image */
+  }
+  
+  .card-body {
+    padding: 15px;
+  }
+  
+  .card-title {
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: 7  00;
+    text-align: left;
+    margin-bottom: 10px;
+    color: #333;
+    font-family: "DM Sans", system-ui, sans-serif;
+  }
+  
+  .card-details p{
+    margin-top: 30px;
+  }

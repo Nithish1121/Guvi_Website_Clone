@@ -1,0 +1,63 @@
+ .course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    margin-top: 0px;
+    height: 800px;
+  }
+  
+  .card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    position: relative; /* Make it a positioning context for the badge */
+  }
+  
+  .cards:hover {
+    /* transform: translateY(-10px); */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-img-top {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    position: relative; /* Positioning context for the image */
+  }
+  
+  .card-body {
+    padding: 15px;
+  }
+  
+  .badges {
+    position: absolute; /* Position it relative to the card container */
+    top: 135px; /* Adjust to overlap the image slightly */
+    left:15%; /* Center it horizontally */
+    transform: translateX(-50%); /* Center it using transform */
+    background: #4998fe;
+    color: #fff;
+    font-size: 14px;
+    padding: 8px 20px 8px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    z-index: 10; /* Ensure it appears above the image */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .cards-title {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 48px;
+  }
+  
+  .card-detail p {
+    font-size: 14px;
+    color: #777;
+    text-align: left;
+  }
